@@ -139,7 +139,7 @@
 &trans   &trans      &trans      &trans          &trans     &trans    &kp HOME   &prev_word       &kp UP_ARROW    &next_word       &kp PAGE_UP     &kp INS
 &trans   &kp LMETA   &kp LALT    &kp LEFT_SHIFT  &kp LCTRL  &trans    &kp END    &kp LEFT         &kp DOWN_ARROW  &kp RIGHT        &kp PAGE_DOWN   &kp K_CMENU
 &trans   &trans      &trans      &trans          &trans     &trans    &trans     &prev_word_sel   &kp PAGE_DOWN   &next_word_sel   &mkp MB1        &mkp MB2
-                                 &tog 1          &trans     &trans    &trans     &trans           &trans
+                                 &trans          &trans     &trans    &trans     &trans           &trans
             >;
         };
 
