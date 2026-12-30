@@ -80,7 +80,7 @@ layers:
   - '&next_word_sel'
   - '&mkp MB1'
   - '&mkp MB2'
-  - {t: Navigate, h: toggle}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
