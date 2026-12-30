@@ -120,7 +120,7 @@
         kb_utils {
             display-name = "Utility";
             bindings = <
-&bootloader   &to 3           &none          &none             &none         &studio_unlock                &trans  &trans  &trans  &trans  &to 0   &trans
+&bootloader   &tog 3          &none          &none             &none         &studio_unlock                &trans  &trans  &trans  &trans  &to 0   &trans
 &none         &none           &kp C_VOL_DN   &kp C_VOL_UP      &none         &none                         &none   &trans  &trans  &trans  &trans  &trans  
 &none         &kp C_PREVIOUS  &kp C_MUTE     &kp C_PLAY_PAUSE  &kp C_NEXT    &none                         &trans  &trans  &trans  &trans  &trans  &trans
 &bt BT_CLR    &bt BT_SEL 0    &bt BT_SEL 1   &bt BT_SEL 2      &bt BT_SEL 3  &bt BT_SEL 4  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
