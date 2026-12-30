@@ -149,7 +149,7 @@
 &kp GRAVE  &kp F1            &kp F2         &kp F3               &kp F4          &kp F5        &msc SCRL_UP     &msc SCRL_LEFT  &mmv MOVE_UP    &msc SCRL_RIGHT   &trans   &trans
 &trans     &bhm LMETA F6     &bhm LALT F7   &bhm LEFT_SHIFT F8   &bhm LCTRL F9   &kp F10       &msc SCRL_DOWN   &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT   &trans   &kp K_CMENU
 &trans     &kp F11           &kp F12        &kp F13              &kp F14         &kp F15       &trans           &mkp MB4        &mkp MB5        &trans            &trans   &trans
-                             &trans         &trans               &trans          &trans        &mkp MB1         &mkp MB2        &mkp MB3
+                                            &trans               &trans          &trans        &mkp MB1         &mkp MB2        &mkp MB3
             >;
         };
 
