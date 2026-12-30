@@ -37,11 +37,11 @@ layers:
   - .
   - /
   - \
-  - {t: BACKSPACE, h: Alt+LCTRL}
-  - {t: RET, h: Mouse}
-  - {t: SPACE, h: Numbers, s: Symbols}
-  - {t: RET, h: Symbols}
-  - {t: BACKSPACE, h: Navigate}
+  - {t: BSPC, h: Alt+LCTRL}
+  - {t: RET, h: Function}
+  - {t: SPACE, h: Numbers}
+  - {t: RET, h: Function}
+  - {t: BSPC, h: Navigate}
   - '&cat'
   Navigate:
   - {t: ▽, type: trans}
@@ -86,31 +86,31 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  Symbols:
+  Function:
   - '`'
-  - '!'
-  - '@'
-  - '#'
-  - $
-  - '%'
-  - ^
-  - '&'
-  - '*'
-  - (
-  - )
-  - '-'
-  - {t: ▽, type: trans}
-  - {t: F1, h: LMETA}
-  - {t: F2, h: LALT}
-  - {t: F3, h: LEFT SHIFT}
-  - {t: F4, h: LCTRL}
+  - F1
+  - F2
+  - F3
+  - F4
   - F5
-  - F6
-  - {t: F7, h: RCTRL}
-  - {t: F8, h: RIGHT SHIFT}
-  - {t: F9, h: RALT}
-  - {t: F10, h: RMETA}
+  - '&msc SCRL_UP'
+  - '&msc SCRL_LEFT'
+  - '&mmv MOVE_UP'
+  - '&msc SCRL_RIGHT'
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: F6, h: LMETA}
+  - {t: F7, h: LALT}
+  - {t: F8, h: LEFT SHIFT}
+  - {t: F9, h: LCTRL}
+  - F10
+  - '&msc SCRL_DOWN'
+  - '&mmv MOVE_LEFT'
+  - '&mmv MOVE_DOWN'
+  - '&mmv MOVE_RIGHT'
+  - {t: ▽, type: trans}
+  - CMENU
   - {t: ▽, type: trans}
   - F11
   - F12
@@ -118,17 +118,17 @@ layers:
   - F14
   - F15
   - {t: ▽, type: trans}
-  - PRINTSCREEN
+  - '&mkp MB4'
+  - '&mkp MB5'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '='
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&mkp MB1'
+  - '&mkp MB2'
+  - '&mkp MB3'
   Numbers:
   - ESC
   - '1'
@@ -172,49 +172,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&num_word 3'
-  Mouse:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '&msc SCRL_UP'
-  - '&msc SCRL_LEFT'
-  - '&mmv MOVE_UP'
-  - '&msc SCRL_RIGHT'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '&msc SCRL_DOWN'
-  - '&mmv MOVE_LEFT'
-  - '&mmv MOVE_DOWN'
-  - '&mmv MOVE_RIGHT'
-  - {t: ▽, type: trans}
-  - CMENU
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '&mkp MB4'
-  - '&mkp MB5'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {type: held}
-  - {t: ▽, type: trans}
-  - '&mkp MB1'
-  - '&mkp MB2'
-  - '&mkp MB3'
   Utility:
   - '&bootloader'
   - ''
